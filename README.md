@@ -1,6 +1,6 @@
 <div align="center">
 
-# ArchiviSicuro
+# ArchivioSicuro
 
 Secure document, note, and media archive for Android.
 
@@ -18,7 +18,7 @@ Secure document, note, and media archive for Android.
 
 ## About
 
-ArchiviSicuro is an Android app for private local archiving of:
+ArchivioSicuro is an Android app for private local archiving of:
 
 - images (PNG/JPG/JPEG)
 - PDF files
@@ -57,7 +57,7 @@ The app is built on classic Android Views with ViewBinding, Room for persistence
 
 - Password is stored in `EncryptedSharedPreferences`.
 - Encryption key is backed by Android Keystore through `MasterKey` (AES256_GCM).
-- Application lock logic is implemented in `ArchiviApp` with:
+- Application lock logic is implemented in `ArchivioApp` with:
   - `isAuthenticated` runtime flag
   - `lastForegroundTime` tracking
   - `LOCK_TIMEOUT_MS = 30_000`
@@ -116,7 +116,7 @@ Primary fields:
 
 ```text
 app/src/main/java/com/ArchivioSicuro/app/
-|-- ArchiviApp.kt                 Application scope, lock timeout, startup cleanup
+|-- ArchivioApp.kt                 Application scope, lock timeout, startup cleanup
 |-- data/
 |   |-- ArchiveItem.kt            Room entity + item type enum
 |   |-- ArchiveDao.kt             Queries and commands (search, filters, trash, move)
@@ -253,7 +253,7 @@ Release signing configuration is not included in repository files.
 - Allowed image extensions in import flow: `png`, `jpg`, `jpeg`.
 - Backup and restore actions in settings are present but currently placeholder (not implemented).
 - Repository contains a version catalog file (`libs.versions.toml`) but app dependencies are currently declared directly in `app/build.gradle.kts`.
-- Naming in repository and app is mixed (`SecureArchive` folder, root project `ArchiviSicuro`, package namespace `com.archiviosicuro.app`).
+- Naming in repository and app is mixed (`SecureArchive` folder, root project `ArchivioSicuro`, package namespace `com.archiviosicuro.app`).
 
 ---
 

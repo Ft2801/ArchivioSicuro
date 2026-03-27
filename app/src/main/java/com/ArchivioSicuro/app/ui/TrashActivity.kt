@@ -7,7 +7,7 @@ import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.ViewModelProvider
 import androidx.recyclerview.widget.LinearLayoutManager
-import com.archiviosicuro.app.ArchiviApp
+import com.archiviosicuro.app.ArchivioApp
 import com.archiviosicuro.app.R
 import com.archiviosicuro.app.databinding.ActivityTrashBinding
 import com.archiviosicuro.app.ui.adapter.TrashAdapter
@@ -19,9 +19,9 @@ class TrashActivity : AppCompatActivity() {
     private lateinit var viewModel: ArchiveViewModel
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        val app = application as ArchiviApp
-        if (app.preferencesManager.isDarkTheme()) setTheme(R.style.Theme_ArchiviSicuro_Dark)
-        else setTheme(R.style.Theme_ArchiviSicuro_Light)
+        val app = application as ArchivioApp
+        if (app.preferencesManager.isDarkTheme()) setTheme(R.style.Theme_ArchivioSicuro_Dark)
+        else setTheme(R.style.Theme_ArchivioSicuro_Light)
         super.onCreate(savedInstanceState)
         binding = ActivityTrashBinding.inflate(layoutInflater)
         setContentView(binding.root)

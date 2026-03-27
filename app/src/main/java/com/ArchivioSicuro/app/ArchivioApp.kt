@@ -8,7 +8,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
 
-class ArchiviApp : Application() {
+class ArchivioApp : Application() {
 
     val database by lazy { AppDatabase.getDatabase(this) }
     val preferencesManager by lazy { PreferencesManager(this) }

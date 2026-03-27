@@ -11,7 +11,7 @@ import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
-import com.archiviosicuro.app.ArchiviApp
+import com.archiviosicuro.app.ArchivioApp
 import com.archiviosicuro.app.R
 import com.archiviosicuro.app.data.ArchiveItem
 import com.archiviosicuro.app.data.ItemType
@@ -53,7 +53,7 @@ class ArchiveAdapter(
     override fun onBindViewHolder(holder: ViewHolder, position: Int) {
         val item = getItem(position)
         val b = holder.binding
-        val isDark = (context.applicationContext as ArchiviApp).preferencesManager.isDarkTheme()
+        val isDark = (context.applicationContext as ArchivioApp).preferencesManager.isDarkTheme()
 
         // Selection checkbox
         b.cbSelect.visibility = if (selectionMode) View.VISIBLE else View.GONE

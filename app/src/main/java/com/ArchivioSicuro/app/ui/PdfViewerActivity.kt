@@ -6,7 +6,7 @@ import android.graphics.pdf.PdfRenderer
 import android.os.Bundle
 import android.os.ParcelFileDescriptor
 import androidx.appcompat.app.AppCompatActivity
-import com.archiviosicuro.app.ArchiviApp
+import com.archiviosicuro.app.ArchivioApp
 import com.archiviosicuro.app.R
 import com.archiviosicuro.app.databinding.ActivityPdfViewerBinding
 import java.io.File
@@ -20,8 +20,8 @@ class PdfViewerActivity : AppCompatActivity() {
     private var totalPages = 0
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        val app = application as ArchiviApp
-        if (app.preferencesManager.isDarkTheme()) setTheme(R.style.Theme_ArchiviSicuro_Dark)
+        val app = application as ArchivioApp
+        if (app.preferencesManager.isDarkTheme()) setTheme(R.style.Theme_ArchivioSicuro_Dark)
         super.onCreate(savedInstanceState)
         binding = ActivityPdfViewerBinding.inflate(layoutInflater)
         setContentView(binding.root)

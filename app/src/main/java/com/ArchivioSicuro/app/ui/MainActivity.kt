@@ -18,7 +18,7 @@ import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.GridLayoutManager
 import androidx.recyclerview.widget.LinearLayoutManager
-import com.archiviosicuro.app.ArchiviApp
+import com.archiviosicuro.app.ArchivioApp
 import com.archiviosicuro.app.R
 import com.archiviosicuro.app.data.ArchiveItem
 import com.archiviosicuro.app.data.ItemType
@@ -37,7 +37,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var binding: ActivityMainBinding
     private lateinit var viewModel: ArchiveViewModel
     private lateinit var adapter: ArchiveAdapter
-    private lateinit var app: ArchiviApp
+    private lateinit var app: ArchivioApp
     private var fabMenuOpen = false
     private var backPressedTime = 0L
     private var pendingFileUri: Uri? = null
@@ -61,11 +61,11 @@ class MainActivity : AppCompatActivity() {
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        app = application as ArchiviApp
+        app = application as ArchivioApp
         if (app.preferencesManager.isDarkTheme()) {
-            setTheme(R.style.Theme_ArchiviSicuro_Dark)
+            setTheme(R.style.Theme_ArchivioSicuro_Dark)
         } else {
-            setTheme(R.style.Theme_ArchiviSicuro_Light)
+            setTheme(R.style.Theme_ArchivioSicuro_Light)
         }
         super.onCreate(savedInstanceState)
         binding = ActivityMainBinding.inflate(layoutInflater)

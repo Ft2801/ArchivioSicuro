@@ -4,19 +4,19 @@ import android.content.Intent
 import android.os.Bundle
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
-import com.archiviosicuro.app.ArchiviApp
+import com.archiviosicuro.app.ArchivioApp
 import com.archiviosicuro.app.R
 import com.archiviosicuro.app.databinding.ActivitySettingsBinding
 
 class SettingsActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivitySettingsBinding
-    private lateinit var app: ArchiviApp
+    private lateinit var app: ArchivioApp
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        app = application as ArchiviApp
-        if (app.preferencesManager.isDarkTheme()) setTheme(R.style.Theme_ArchiviSicuro_Dark)
-        else setTheme(R.style.Theme_ArchiviSicuro_Light)
+        app = application as ArchivioApp
+        if (app.preferencesManager.isDarkTheme()) setTheme(R.style.Theme_ArchivioSicuro_Dark)
+        else setTheme(R.style.Theme_ArchivioSicuro_Light)
         super.onCreate(savedInstanceState)
         binding = ActivitySettingsBinding.inflate(layoutInflater)
         setContentView(binding.root)

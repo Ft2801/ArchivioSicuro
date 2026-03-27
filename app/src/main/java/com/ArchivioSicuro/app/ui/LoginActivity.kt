@@ -5,21 +5,21 @@ import android.os.Bundle
 import android.view.View
 import android.view.inputmethod.EditorInfo
 import androidx.appcompat.app.AppCompatActivity
-import com.archiviosicuro.app.ArchiviApp
+import com.archiviosicuro.app.ArchivioApp
 import com.archiviosicuro.app.R
 import com.archiviosicuro.app.databinding.ActivityLoginBinding
 
 class LoginActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityLoginBinding
-    private lateinit var app: ArchiviApp
+    private lateinit var app: ArchivioApp
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        app = application as ArchiviApp
+        app = application as ArchivioApp
         if (app.preferencesManager.isDarkTheme()) {
-            setTheme(R.style.Theme_ArchiviSicuro_Dark)
+            setTheme(R.style.Theme_ArchivioSicuro_Dark)
         } else {
-            setTheme(R.style.Theme_ArchiviSicuro_Light)
+            setTheme(R.style.Theme_ArchivioSicuro_Light)
         }
         super.onCreate(savedInstanceState)
         binding = ActivityLoginBinding.inflate(layoutInflater)
