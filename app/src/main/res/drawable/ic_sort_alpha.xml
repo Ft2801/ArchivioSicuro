@@ -1,0 +1,10 @@
+<!-- res/drawable/ic_sort_alpha.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#000000"
+        android:pathData="M12.93,2h-1.86L6,14h2.2l1.04,-3h5.52l1.04,3H18L12.93,2zM10.02,9L12,3.84 13.98,9h-3.96zM3,18h6v2H3v-2zM3,14h9v2H3v-2z" />
+</vector>

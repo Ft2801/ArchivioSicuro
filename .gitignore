@@ -1,0 +1,54 @@
+﻿# Android build outputs
+*.apk
+*.ap_
+*.aab
+*.aar
+*.dex
+
+# Gradle
+.gradle/
+build/
+*/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local machine config
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+captures/
+.navigation/
+
+# VS Code
+.vscode/
+
+# Native build intermediates
+.externalNativeBuild/
+.cxx/
+
+# Kotlin / KSP / kapt generated
+*/build/generated/
+*/build/generated/ksp/
+*/build/tmp/kotlin-classes/
+
+# Lint, test and reports
+*/build/reports/
+*/build/test-results/
+*.hprof
+
+# Logs
+*.log
+
+# Signing material
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
